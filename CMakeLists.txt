@@ -26,21 +26,6 @@ option (CALCULISTO_URI_INSTALL
     ${PROJECT_IS_TOP_LEVEL}
 )
 
-# PEGTL, which parses the URIs: the installed one if its version is
-# compatible, otherwise downloaded. PEGTL always generates its installation
-# rules, so a downloaded one is installed with uri. Its headers are system
-# headers, as those of an installed one: the warnings of the tests are ours.
-include (FetchContent)
-FetchContent_Declare (pegtl
-    GIT_REPOSITORY https://github.com/taocpp/PEGTL.git
-    GIT_TAG        3.2.9
-    GIT_SHALLOW    TRUE
-    SYSTEM
-    FIND_PACKAGE_ARGS 3.2
-)
-FetchContent_MakeAvailable (pegtl)
-target_link_libraries (calculisto_uri INTERFACE taocpp::pegtl)
-
 if (CALCULISTO_URI_INSTALL)
     include (CMakePackageConfigHelpers)
     # Header-only, so independent of the architecture: under share/.

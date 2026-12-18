@@ -1,6 +1,5 @@
 -std=c++20
 -Iinclude
--Ibuild/dev/_deps/pegtl-src/include
 -Wall
 -Wextra
 -Wpedantic

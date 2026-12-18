@@ -98,8 +98,7 @@ endif ()
 
 # The installation: install into the build directory, then build and run a
 # project using the installed library through find_package. The project also
-# searches the prefixes where PEGTL may have been found (when it was
-# downloaded instead, it is installed with uri).
+# searches CMAKE_PREFIX_PATH.
 if (CALCULISTO_URI_INSTALL)
     set (test_prefix "${PROJECT_BINARY_DIR}/test-install")
     set (consumer_prefix_path "${test_prefix}")
