@@ -144,8 +144,6 @@ tests_decode_percent = {{
     */
 }};
 
-    auto
-cnt = 0;
 for (auto&& test: tests_decode_percent)
 {
         auto&
@@ -157,6 +155,5 @@ for (auto&& test: tests_decode_percent)
     {
         INFO(input);
     }
-    ++cnt;
 }
 } // TEST_CASE("uri.hpp")
