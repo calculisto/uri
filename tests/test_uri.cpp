@@ -1,5 +1,5 @@
 #include <doctest/doctest.h>
-#include "../include/calculisto/uri/uri.hpp"
+#include <calculisto/uri/uri.hpp>
 #include <array>
     using namespace calculisto::uri;
 
