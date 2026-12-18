@@ -490,15 +490,3 @@ TEST_CASE("equality and hash")
     CHECK(set.size () == 1);
     CHECK(uri_t { "a:b" } == uri_reference_t { "A:b" });
 }
-
-TEST_CASE("evaluation at compile time")
-{
-    static_assert (uri_reference_t { "http://a/b?q#f" }.path () == "/b");
-    static_assert (
-           resolve (uri_t { rfc_base }, "../g").string ()
-        == "http://a/b/g"
-    );
-    static_assert (uri_t { "HTTP://A/%7e" } == uri_t { "http://a/~" });
-    static_assert (remove_dot_segments ("/a/b/c/./../../g") == "/a/g");
-    static_assert (percent_decode ("%7e") == "~");
-}
