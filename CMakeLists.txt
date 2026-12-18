@@ -1,7 +1,7 @@
 cmake_minimum_required (VERSION 3.25)
 
 project (calculisto_uri
-    VERSION 0.0.0
+    VERSION 0.1.0
     DESCRIPTION "Parsing and resolution of URI references (RFC 3986)"
     LANGUAGES CXX
 )
